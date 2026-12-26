@@ -112,7 +112,7 @@ function App() {
         <strong> {correctQuestionsCount} questions correct for a score of {finalScore}% on the Chicago local news quiz 2025!</strong> <br/>
         <div>
           <img 
-            src={require('./images/results/results-' + finalScore + 'percent.jpg')}
+            src={require('./images/results_2025/results-' + finalScore + 'percent.jpg')}
             alt={'Results graphic'}
             height="auto" width="100%">
           </img>

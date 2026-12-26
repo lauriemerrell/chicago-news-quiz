@@ -2,28 +2,26 @@
     {
         "questionId": "1",
         "type": "MCQ",
-        "question": "What is the address of the building in Chicago that was subjected to a militarized nighttime raid by federal immigration agents in September 2025?",
-        "answers": ["1930 Beach Street", "875 N. Michigan Avenue", "7500 S. South Shore Drive", "1600 Pennsylvania Avenue"],
-        "correctAnswer": ["7500 S. South Shore Drive"],
-        "source": "https://blockclubchicago.org/2025/09/30/armed-agents-in-unmarked-vans-target-south-shore-apartment-building/"
+        "question": "Reverend Jesse Jackson Sr. died this year. Which of the following positions did he NOT hold in his long career?",
+        "answers": ["President of the Rainbow/PUSH Coalition", "Shadow United States Senator for the District of Columbia", "United States Congressman (House of Representatives)", "Special Envoy of the President and Secretary of State for the promotion of democracy in Africa."],
+        "correctAnswer": ["United States Congressman (House of Representatives)"],
+        "source": "https://chicago.suntimes.com/obituaries/2026/02/17/rev-jesse-jackson-civil-rights-leader-rainbow-push-obituary"
     },
     {
         "questionId": "2",
         "type": "MCQ",
-        "image_id": "2025_1",
-        "alt": "A photo of a brick house with a red door at address 212; credit Tyler Pasciak LaRiviere/Sun-Times",
-        "question": "Pope Leo XIV's childhood home is in which Chicagoland municipality?",
-        "answers": ["Chicago", "Dolton", "Burnham", "Dixmoor"],
-        "correctAnswer": ["Dolton"],
-        "source": "https://www.wbez.org/real-estate-development/2025/05/09/pope-leo-xivs-childhood-home-no-longer-for-sale-could-it-become-a-historic-site"
+        "question": "Which Chicago area suburb has dubbed itself 'the data center capital of the Midwest'?",
+        "answers": ["Elk Grove Village", "Schaumburg", "Arlington Heights", "Hoffman Estates"],
+        "correctAnswer": ["Elk Grove Village"],
+        "source": "https://www.nbcchicago.com/news/local/data-center-capital-of-the-midwest-expands-as-pritzker-calls-for-regulations/3952720/"
     },
     {
         "questionId": "3",
         "type": "MCQ",
-        "question": "Which alderperson was appointed by Mayor Johnson in 2025 to a city council seat formerly held by their father?",
-        "answers": ["Walter 'Red' Burnett", "Nicole Lee", "Monique Scott", "Ed Burke"],
-        "correctAnswer": ["Walter 'Red' Burnett"],
-        "source": "https://news.wttw.com/2025/10/15/same-name-new-legacy-ald-walter-red-burnett-his-new-role-and-development-west-loop"
+        "question": "Over the summer, Chicagoans were alarmed at the sight of a burning cross in what prominent location?",
+        "answers": ["The Bean", "Gallagher Way", "Navy Pier", "Grant Park"],
+        "correctAnswer": ["Grant Park"],
+        "source": "https://chicago.suntimes.com/crime/2026/06/10/officials-faith-leaders-outraged-by-burning-cross-in-grant-park-reward-offered"
     },
     {
         "questionId": "4",
