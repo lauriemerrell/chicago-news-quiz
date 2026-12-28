@@ -84,9 +84,9 @@
     {
         "questionId": "11",
         "type": "MCQ",
-        "question": "Tasa Coffee Roasters permanently closed after one of its co-founders was identified on a list of ICE employees. What is the name of that co-founder?",
-        "answers": ["Jack Marquez", "Peter Marquez", "Pierre Marquez", "Charles Exum"],
-        "correctAnswer": ["Pierre Marquez"],
+        "question": "Tasa Coffee Roasters permanently closed after one of its co-founders was identified as what?",
+        "answers": ["A corrupt politican", "An ICE/DHS employee", "A slumlord"],
+        "correctAnswer": ["An ICE/DHS employee"],
         "source": "https://blockclubchicago.org/2026/11/24/humboldt-park-coffee-shop-announces-its-permanently-closed-after-fallout-over-ice-allegations/"
     },
     {
