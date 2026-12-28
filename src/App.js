@@ -165,7 +165,7 @@ function App() {
             </div>
             {completedQuestions[index] && 
             <div style={{'paddingTop': '1%'}}>
-              <strong> {questionEmojis[index]} Correct answer: </strong> {entry['correctAnswer']} (<a href={entry['source']}>source</a>)
+              <strong> {questionEmojis[index]} Correct answer: </strong> {entry['correctAnswer']} (<a href={entry['source'] } target="_blank">source</a>)
             </div> }
             </div>
           </div>
