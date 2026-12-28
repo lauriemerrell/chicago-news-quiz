@@ -1,6 +1,6 @@
 import './App.css';
 import { useState } from 'react'
-import quiz_data from './quiz_data.json'
+import quiz_data from './quiz_data_2026.json'
 import Button from 'react-bootstrap/Button'
 
 function App() {
@@ -16,15 +16,15 @@ function App() {
         transform: 'translate(-50%, -50%)', 
         'overflow-y': 'scroll'
     }}>
-      <div><h1>How closely did you follow Chicago local news in 2025?</h1></div>
+      <div><h1>How closely did you follow Chicago local news in 2026?</h1></div>
       <div><p>Test your knowledge with this 20 question quiz!</p></div>
       <div><StartButton/></div>
       <div style={{'paddingTop': '10%'}}>
         <p>Created by Laurie Merrell</p>
-        <p>Accurate as of December 24, 2025</p>
+        <p>Accurate as of December 26, 2026</p>
         <p><a href="https://bsky.app/profile/laurie-merrell.bsky.social">Follow me on Bluesky</a> 
         <br/> 
-        <a href="https://github.com/lauriemerrell/chicago-news-quiz-2025">See the code on GitHub</a></p>
+        <a href="https://github.com/lauriemerrell/chicago-news-quiz">See the code on GitHub</a></p>
       </div>
       </div>
     )
@@ -109,10 +109,10 @@ function App() {
       return(      
       <div>
         <h2 style={{'paddingTop': '5%', 'paddingBottom': '1%'}}>Results:</h2>
-        <strong> {correctQuestionsCount} questions correct for a score of {finalScore}% on the Chicago local news quiz 2025!</strong> <br/>
+        <strong> {correctQuestionsCount} questions correct for a score of {finalScore}% on the Chicago local news quiz 2026!</strong> <br/>
         <div>
           <img 
-            src={require('./images/results/results-' + finalScore + 'percent.jpg')}
+            src={require('./images/results_2026/results-' + finalScore + 'percent.jpg')}
             alt={'Results graphic'}
             height="auto" width="100%">
           </img>
@@ -144,7 +144,7 @@ function App() {
                     <img 
                       src={require('./images/' + entry['image_id'] + '.jpg')}
                       alt={entry['alt']}
-                      height="auto" width="100%">
+                      height="auto" width="auto">
                     </img>
                     <br/>
                     <br/>

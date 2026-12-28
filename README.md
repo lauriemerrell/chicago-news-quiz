@@ -19,6 +19,9 @@ The answers are in `quiz_data.json`. I didn't bother trying to make the key secr
 * 2025_1: https://www.wbez.org/real-estate-development/2025/05/09/pope-leo-xivs-childhood-home-no-longer-for-sale-could-it-become-a-historic-site
 * 2025_2: https://blockclubchicago.org/2025/01/13/cta-boss-dorval-carter-retires-after-years-of-mounting-pressure-over-struggling-transit-service/
 
+2026:
+* 2026_1: https://ballotpedia.org/Jessica_Biggs
+
 
 General:
 * Chicago flag favicon: https://en.wikipedia.org/wiki/Flag_of_Chicago
