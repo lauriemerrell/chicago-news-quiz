@@ -45,7 +45,7 @@
         "questionId": "6",
         "type": "MCQ",
         "question": "Over a dozen candidates are running for Chicago mayor in the upcoming election. Which of the following mayoral candidates was NOT also running for another office in November 2026?",
-        "answers": ["Alexi Giannoulias", "Mike Quigley", "Maria Pappas", "Susanna Mendoza"],
+        "answers": ["Alexi Giannoulias", "Mike Quigley", "Maria Pappas", "Susana Mendoza"],
         "correctAnswer": ["Susanna Mendoza"],
         "source": "https://blockclubchicago.org/2026/09/22/lawsuit-seeks-to-stop-giannoulias-pappas-quigley-from-running-for-mayor-other-offices-at-same-time/"
     },
