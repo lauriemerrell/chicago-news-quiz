@@ -11,7 +11,7 @@
         "questionId": "2",
         "type": "MCQ",
         "question": "Which Chicago area suburb has dubbed itself 'the data center capital of the Midwest'?",
-        "answers": ["Elk Grove Village", "Schaumburg", "Arlington Heights", "Hoffman Estates"],
+        "answers": ["Schaumburg", "Arlington Heights", "Hoffman Estates", "Elk Grove Village"],
         "correctAnswer": ["Elk Grove Village"],
         "source": "https://www.nbcchicago.com/news/local/data-center-capital-of-the-midwest-expands-as-pritzker-calls-for-regulations/3952720/"
     },
@@ -19,7 +19,7 @@
         "questionId": "3",
         "type": "MCQ",
         "question": "Over the summer, Chicagoans were alarmed at the sight of a burning cross placed in what prominent location?",
-        "answers": ["A bridge over the Kennedy", "Gallagher Way", "Adler Planetarium", "Grant Park"],
+        "answers": ["A bridge over the Kennedy", "Gallagher Way", "Grant Park", "Adler Planetarium"],
         "correctAnswer": ["Grant Park"],
         "source": "https://chicago.suntimes.com/crime/2026/06/10/officials-faith-leaders-outraged-by-burning-cross-in-grant-park-reward-offered"
     },
@@ -53,7 +53,7 @@
         "questionId": "7",
         "type": "MCQ",
         "question": "According to police data as of early September, Chicago had 122 homicides this summer (June, July, and August). The last summer with fewer homicides was in:",
-        "answers": ["1965", "2020", "1990", "1925"],
+        "answers": ["1925","1965", "1990", "2020"],
         "correctAnswer": ["1965"],
         "source": "https://www.wbez.org/criminal-justice/2026/09/02/chicago-violence-mayor-johnson-giannoulias-quigley-mendoza"
     },
@@ -85,7 +85,7 @@
         "questionId": "11",
         "type": "MCQ",
         "question": "Tasa Coffee Roasters permanently closed after one of its co-founders was identified on a list of ICE employees. What is the name of that co-founder?",
-        "answers": ["Jack Marquez", "Pierre Marquez", "Peter Marquez", "Charles Exum"],
+        "answers": ["Jack Marquez", "Peter Marquez", "Pierre Marquez", "Charles Exum"],
         "correctAnswer": ["Pierre Marquez"],
         "source": "https://blockclubchicago.org/2026/11/24/humboldt-park-coffee-shop-announces-its-permanently-closed-after-fallout-over-ice-allegations/"
     },
@@ -125,7 +125,7 @@
         "questionId": "16",
         "type": "MCQ",
         "question": "This year Chicago set which of the following weather-related records?",
-        "answers": ["Latest snowfall", "Longest streak of cloudy days", "Lowest temperature"],
+        "answers": ["Longest streak of cloudy days", "Latest snowfall", "Lowest temperature"],
         "correctAnswer": ["Latest snowfall"],
         "source": "https://chicago.suntimes.com/weather/2026/12/09/what-to-know-chicago-record-for-latest-snowfall-over-140-years"
     },
