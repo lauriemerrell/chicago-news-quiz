@@ -109,10 +109,10 @@ function App() {
       return(      
       <div>
         <h2 style={{'paddingTop': '5%', 'paddingBottom': '1%'}}>Results:</h2>
-        <strong> {correctQuestionsCount} questions correct for a score of {finalScore}% on the Chicago local news quiz 2025!</strong> <br/>
+        <strong> {correctQuestionsCount} questions correct for a score of {finalScore}% on the Chicago local news quiz 2026!</strong> <br/>
         <div>
           <img 
-            src={require('./images/results_2025/results-' + finalScore + 'percent.jpg')}
+            src={require('./images/results_2026/results-' + finalScore + 'percent.jpg')}
             alt={'Results graphic'}
             height="auto" width="100%">
           </img>
@@ -144,7 +144,7 @@ function App() {
                     <img 
                       src={require('./images/' + entry['image_id'] + '.jpg')}
                       alt={entry['alt']}
-                      height="auto" width="100%">
+                      height="auto" width="auto">
                     </img>
                     <br/>
                     <br/>

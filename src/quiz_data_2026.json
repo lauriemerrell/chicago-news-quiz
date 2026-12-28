@@ -2,10 +2,10 @@
     {
         "questionId": "1",
         "type": "MCQ",
-        "question": "Reverend Jesse Jackson Sr. died this year. Which of the following positions did he NOT hold in his long career?",
-        "answers": ["President of the Rainbow/PUSH Coalition", "Shadow United States Senator for the District of Columbia", "United States Congressman (House of Representatives)", "Special Envoy of the President and Secretary of State for the promotion of democracy in Africa."],
-        "correctAnswer": ["United States Congressman (House of Representatives)"],
-        "source": "https://chicago.suntimes.com/obituaries/2026/02/17/rev-jesse-jackson-civil-rights-leader-rainbow-push-obituary"
+        "question": "Chicago Police Superintendent Larry Snelling retired this summer. Which mayor had appointed him?",
+        "answers": ["Richard M Daley", "Rahm Emanuel", "Lori Lightfoot", "Brandon Johnson"],
+        "correctAnswer": ["Brandon Johnson"],
+        "source": "https://blockclubchicago.org/2026/07/01/chicago-police-supt-larry-snelling-to-retire-after-overseeing-historic-drop-in-crime/"
     },
     {
         "questionId": "2",
@@ -18,148 +18,148 @@
     {
         "questionId": "3",
         "type": "MCQ",
-        "question": "Over the summer, Chicagoans were alarmed at the sight of a burning cross in what prominent location?",
-        "answers": ["The Bean", "Gallagher Way", "Navy Pier", "Grant Park"],
+        "question": "Over the summer, Chicagoans were alarmed at the sight of a burning cross placed in what prominent location?",
+        "answers": ["A bridge over the Kennedy", "Gallagher Way", "Adler Planetarium", "Grant Park"],
         "correctAnswer": ["Grant Park"],
         "source": "https://chicago.suntimes.com/crime/2026/06/10/officials-faith-leaders-outraged-by-burning-cross-in-grant-park-reward-offered"
     },
     {
         "questionId": "4",
         "type": "MCQ",
-        "question": "In October the state legislature passed a bill creating a new regional transportation agency that will oversee CTA, Metra, and Pace. What is the new agency called?",
-        "answers": ["Northern Illinois Transit Authority (NITA)", "Metropolitan Mobility Authority (MMA)", "Regional Transportation Authority (RTA)"],
-        "correctAnswer": ["Northern Illinois Transit Authority (NITA)"],
-        "source": "https://metroplanning.org/illinois-passes-the-northern-illinois-transit-authority-act/"
+        "image_id": "2026_1",
+        "alt_text": "A headshot photo of a smiling white woman with bob-length blond hair framing her face; photo credit Ballotpedia",
+        "question": "Come January 15, 2027, what position will this person hold?",
+        "answers": ["Cook County President", "President of the Chicago Public Schools School Board", "United States Congressperson for IL-09"],
+        "correctAnswer": ["President of the Chicago Public Schools School Board"],
+        "source": "https://ballotpedia.org/Jessica_Biggs"
     },
     {
         "questionId": "5",
         "type": "MCQ",
-        "question": "What Chicago hospital closed in August citing an inability to bill Medicare and Medicaid?",
-        "answers": ["Cook County", "Northwestern", "Thorek", "Weiss"],
-        "correctAnswer": ["Weiss"],
-        "source": "https://blockclubchicago.org/2025/08/10/weiss-hospital-owner-defends-actions-amid-closure-criticism-of-his-tenure-weve-had-to-fight-and-figure-it-out/"
+        "question": "What Chicago-area hospital closed this year, following the closure of another hospital with the same owners last year?",
+        "answers": ["West Suburban Medical Center", "Cook County Hospital", "Rush Oak Park Hospital", "Weiss Memorial Hospital"],
+        "correctAnswer": ["West Suburban Medical Center"],
+        "source": "https://chicago.suntimes.com/health/2026/09/11/west-suburban-weiss-memorial-hospitals-receivership-legal-battle"
     },
     {
         "questionId": "6",
         "type": "MCQ",
-        "question": "What new facility has been approved for The 78 South Loop megadevelopment?",
-        "answers": ["Quantum computing campus", "Chicago Fire Stadium", "Chicago Bears Stadium", "Mayoral mansion"],
-        "correctAnswer": ["Chicago Fire Stadium"],
-        "source": "https://news.wttw.com/2025/10/02/approval-new-chicago-fire-stadium-78-has-some-community-members-concerned"
+        "question": "Over a dozen candidates are running for Chicago mayor in the upcoming election. Which of the following mayoral candidates was NOT also running for another office in November 2026?",
+        "answers": ["Alexi Giannoulias", "Mike Quigley", "Maria Pappas", "Susanna Mendoza"],
+        "correctAnswer": ["Susanna Mendoza"],
+        "source": "https://blockclubchicago.org/2026/09/22/lawsuit-seeks-to-stop-giannoulias-pappas-quigley-from-running-for-mayor-other-offices-at-same-time/"
     },
     {
         "questionId": "7",
         "type": "MCQ",
-        "question": "According to police data, Chicago had 123 homicides this summer. The last summer with fewer homicides was in:",
+        "question": "According to police data as of early September, Chicago had 122 homicides this summer (June, July, and August). The last summer with fewer homicides was in:",
         "answers": ["1965", "2020", "1990", "1925"],
         "correctAnswer": ["1965"],
-        "source": "https://www.wbez.org/news/2025/09/03/chicago-sees-its-fewest-summer-murders-since-1965"
+        "source": "https://www.wbez.org/criminal-justice/2026/09/02/chicago-violence-mayor-johnson-giannoulias-quigley-mendoza"
     },
     {
         "questionId": "8",
         "type": "MCQ",
-        "question": "What new CTA facility/facilities opened to riders this year?",
-        "answers": ["South Side Red Line extension", "Damen Pink Line station", "Belmont Flyover", "Rebuilt North Side Red Line stations"],
-        "correctAnswer": ["Rebuilt North Side Red Line stations"],
-        "source": "https://blockclubchicago.org/2025/07/20/new-far-north-side-red-line-stations-open-after-years-of-construction-closures-were-so-excited/"
+        "question": "Reverend Jesse Jackson Sr. died this year. Which of the following positions did he NOT hold in his long career?",
+        "answers": ["President, Rainbow/PUSH Coalition", "Shadow United States Senator for the District of Columbia", "United States Congressperson", "Special Envoy of the President and Secretary of State for the promotion of democracy in Africa"],
+        "correctAnswer": ["United States Congressperson"],
+        "source": "https://chicago.suntimes.com/obituaries/2026/02/17/rev-jesse-jackson-civil-rights-leader-rainbow-push-obituary"
     },
     {
         "questionId": "9",
         "type": "MCQ",
-        "question": "As of December 24, 2025, what is the current composition of the sitting Chicago Public Schools Board?",
-        "answers": ["100% appointed by the mayor", "52% appointed by the mayor, 48% elected", "25% appointed by the mayor, 75% elected", "100% elected"],
-        "correctAnswer": ["52% appointed by the mayor, 48% elected"],
-        "source": "https://www.cps.edu/about/chicago-board-of-education/"
+        "question": "Which Chicago restaurant business has been embroiled in a succession controversy and legal battles after the death of the previous owner?",
+        "answers": ["Harold's Chicken Shack", "Table, Donkey and Stick", "Potbelly's Sandwich Shop", "Uncle Remus Saucy Fried Chicken"],
+        "correctAnswer": ["Harold's Chicken Shack"],
+        "source": "https://www.chicagotribune.com/2026/07/09/harolds-chicken-shack-owners/"
     },
     {
         "questionId": "10",
         "type": "MCQ",
-        "question": "Which local college basketball celebrity passed away this year at the age of 106?",
-        "answers": ["Sister Jean", "Pope Leo", "Sister Dolores", "Sister Joan"],
-        "correctAnswer": ["Sister Jean"],
-        "source": "https://news.luc.edu/stories/news/news-about-sister-jean/"
+        "question": "The Obama Presidential Center opened this year in Jackson Park. Which of the following amenities is NOT part of the campus?",
+        "answers": ["Chicago Public Library branch", "Museum", "Affordable housing", "Basketball court"],
+        "correctAnswer": ["Affordable housing"],
+        "source": "https://southsideweekly.com/obama-presidential-center-opens-on-juneteenth/"
     },
     {
         "questionId": "11",
         "type": "MCQ",
-        "image_id": "2025_2",
-        "alt_text": "A Black man with gray hair and glasses wearing a suit speaks at a lectern; photo credit Colin Boyle/Block Club Chicago",
-        "question": "This person retired this year from a prominent public position. Who is he?",
-        "answers": ["Dorval Carter Jr.", "Brandon Johnson", "Randy Clarke", "Michael Eaddy"],
-        "correctAnswer": ["Dorval Carter Jr."],
-        "source": "https://blockclubchicago.org/2025/01/13/cta-boss-dorval-carter-retires-after-years-of-mounting-pressure-over-struggling-transit-service/"
+        "question": "Tasa Coffee Roasters permanently closed after one of its co-founders was identified on a list of ICE employees. What is the name of that co-founder?",
+        "answers": ["Jack Marquez", "Pierre Marquez", "Peter Marquez", "Charles Exum"],
+        "correctAnswer": ["Pierre Marquez"],
+        "source": "https://blockclubchicago.org/2026/11/24/humboldt-park-coffee-shop-announces-its-permanently-closed-after-fallout-over-ice-allegations/"
     },
     {
         "questionId": "12",
         "type": "MCQ",
-        "question": "What proposed tax was the controversial focus of budget negotiations between the mayor and city council this year?",
-        "answers": ["Real estate transfer tax", "Downtown TIF", "Corporate head tax", "Graduated income tax"],
-        "correctAnswer": ["Corporate head tax"],
-        "source": "https://www.wbez.org/city-hall/2025/12/19/chicago-city-council-approves-alternate-revenue-plan-minus-mayor-brandon-johnsons-corporate-head-tax"
+        "question": "The Chicago Public School Board passed a 2026-2027 budget that relied on what controversial source of funding?",
+        "answers": ["Corporate head tax", "Downtown TIF", "State funds that were not yet appropriated"],
+        "correctAnswer": ["State funds that were not yet appropriated"],
+        "source": "https://chicago.suntimes.com/chicago-school-board/2026/07/30/chicago-school-board-approves-budget-that-reverses-layoffs-but-counts-on-shaky-state-funds"
     },
     {
         "questionId": "13",
         "type": "MCQ",
-        "question": "Chicago police officer Krystal Rivera was killed in the line of duty this year. Who killed her?",
-        "answers": ["Her partner", "A suspect she was pursuing", "A hit and run driver"],
-        "correctAnswer": ["Her partner"],
-        "source": "https://news.wttw.com/2025/12/11/family-chicago-police-officer-krystal-rivera-suing-department-partner-who-fatally-shot"
+        "question": "Which utility provider left residents of Gary, Indiana without power for weeks after summer storms?",
+        "answers": ["ComEd", "NIPSCO", "Ameren","Kankakee Valley REMC"],
+        "correctAnswer": ["NIPSCO"],
+        "source": "https://gary.capitalbnews.org/gary-nipsco-power-outage-investigation-lawsuit/"
     },
     {
         "questionId": "14",
         "type": "MCQ",
-        "question": "Chicagoans got together to create whistle packs to distribute to help notify their communities about federal immigration activity. What were many whistle-packing events called?",
-        "answers": ["Whistlefest", "Whistlemania", "WhistleTime"],
-        "correctAnswer": ["Whistlemania"],
-        "source": "https://blockclubchicago.org/2025/10/15/hundreds-pack-chicago-whistlemania-events-in-effort-to-fight-ice-we-have-to-stand-up-for-one-another/"
+        "question": "A Chicago Cub won National League MVP this year. What three-letter nickname does he go by?",
+        "answers": ["PCA", "CSW","PAC","APC"],
+        "correctAnswer": ["PCA"],
+        "source": "https://chicago.suntimes.com/bears/2026/11/12/bears-caleb-williams-pete-crow-armstrong-stars-national-league-mvp-video-nfl"
     },
     {
         "questionId": "15",
         "type": "MCQ",
-        "question": "People taken by ICE and CBP in Chicagoland were primarily taken to a detention facility in which suburb?",
-        "answers": ["Evanston", "Harvey", "Dolton", "Broadview"],
-        "correctAnswer": ["Broadview"],
-        "source": "https://www.wbez.org/immigration/2025/10/01/broadview-immigration-processing-center-detention-ice-dhs"
+        "question": "What is the name of the sitting US Attorney for the Northern District of Illinois who has been forced to testify before a judge to account for his conduct during the now-dismissed case against the 'Broadview Six' anti-ICE protestors?",
+        "answers": ["April Perry", "Matthew Skiba", "Todd Blanche", "Andrew Boutros"],
+        "correctAnswer": ["Andrew Boutros"],
+        "source": "https://news.wttw.com/2026/12/02/boutros-faces-reckoning-over-conduct-broadview-six-case-high-stakes-hearing"
     },
     {
         "questionId": "16",
         "type": "MCQ",
-        "question": "Which Chicago restaurant lost one of its Michelin stars this year?",
-        "answers": ["Smyth", "Kasama", "Alinea", "Oriole"],
-        "correctAnswer": ["Alinea"],
-        "source": "https://chicago.eater.com/restaurant-news/165665/alinea-chicago-restaurant-loses-one-michelin-star-grant-achatz"
+        "question": "This year Chicago set which of the following weather-related records?",
+        "answers": ["Latest snowfall", "Longest streak of cloudy days", "Lowest temperature"],
+        "correctAnswer": ["Latest snowfall"],
+        "source": "https://chicago.suntimes.com/weather/2026/12/09/what-to-know-chicago-record-for-latest-snowfall-over-140-years"
     },
     {
         "questionId": "17",
         "type": "MCQ",
-        "question": "Chance the Rapper released a new album this year. What is it called?",
-        "answers": ["Acid Rap", "Star Line", "Coloring Book", "Heavn"],
-        "correctAnswer": ["Star Line"],
-        "source": "https://chicagoreader.com/music/concert-preview/chance-the-rapper-huntington-bank-pavilion/"
+        "question": "A now-scrapped proposal for a new Amtrak facility faced significant community opposition. What neighborhood was the proposed site located in?",
+        "answers": ["Lincoln Park", "South Loop", "Bridgeport", "Bronzeville"],
+        "correctAnswer": ["Bridgeport"],
+        "source": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/"
     },
     {
         "questionId": "18",
         "type": "MCQ",
-        "question": "Cook County property tax bills were sent out ____ this year.",
-        "answers": ["Early", "On time", "Late"],
-        "correctAnswer": ["Late"],
-        "source": "https://news.wttw.com/2025/11/25/cook-county-board-review-reopen-2025-property-tax-appeals-window"
+        "question": "Both the Illinois and Indiana state legislatures (separately) passed pieces of legislation this year related to Bears stadium siting options.",
+        "answers": ["True", "False"],
+        "correctAnswer": ["True"],
+        "source": "https://chicago.suntimes.com/bears-stadium/2026/12/03/bears-stadium-bill-illinois-general-assembly-arlington-heights-chicago-hammond-indiana"
     },
     {
         "questionId": "19",
         "type": "MCQ",
-        "question": "Northwestern University agreed to pay the federal government $75 million as part of an agreement to restore federal funding to the university.",
-        "answers": ["True", "False"],
-        "correctAnswer": ["True"],
-        "source": "https://dailynorthwestern.com/2025/11/28/campus/northwestern-strikes-deal-with-trump-administration-to-restore-federal-funding/"
+        "question": "The Northern Illinois Transit Authority (NITA) formally replaced which existing body this year?",
+        "answers": ["Chicago Transit Authority (CTA)", "Chicago Metropolitan Agency for Planning (CMAP)", "Regional Transportation Authority (RTA)"],
+        "correctAnswer": ["Regional Transportation Authority (RTA)"],
+        "source": "https://chicago.suntimes.com/transportation/2026/06/01/nita-rta-transit-law-cta-metra-pace"
     },
     {
         "questionId": "20",
         "type": "MCQ",
-        "question": "Cook County circuit judges selected a new chief judge for the first time in over 20 years. Who is the new chief judge?",
-        "answers": ["Timothy Evans", "Nichole Patten", "Eileen O'Neill Burke", "Charles Beach"],
-        "correctAnswer": ["Charles Beach"],
-        "source": "https://www.injusticewatch.org/judges/court-administration/2025/charles-beach-cook-county-chief-judge/"
+        "question": "A cybersecurity incident on Thanksgiving Day took down many core online services for several weeks at which of the following local offices?",
+        "answers": ["Cook County Circuit Court", "Chicago City Council", "Cook County Assessor's Office", "Chicago Park District"],
+        "correctAnswer": ["Cook County Circuit Court"],
+        "source": "https://news.wttw.com/2026/12/18/cook-county-court-s-critical-e-filing-records-services-restored-after-cybersecurity"
 
     }
 ]
