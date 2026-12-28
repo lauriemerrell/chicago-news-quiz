@@ -84,7 +84,7 @@
     {
         "questionId": "11",
         "type": "MCQ",
-        "question": "Tasa Coffee Roasters permanently closed after one of its co-founders was identified as what?",
+        "question": "Tasa Coffee Roasters in West Humboldt Park permanently closed after one of its co-founders was identified as what?",
         "answers": ["A corrupt politican", "An ICE/DHS employee", "A slumlord"],
         "correctAnswer": ["An ICE/DHS employee"],
         "source": "https://blockclubchicago.org/2026/11/24/humboldt-park-coffee-shop-announces-its-permanently-closed-after-fallout-over-ice-allegations/"
@@ -156,10 +156,10 @@
     {
         "questionId": "20",
         "type": "MCQ",
-        "question": "A cybersecurity incident on Thanksgiving Day took down many core online services for several weeks at which of the following local offices?",
-        "answers": ["Cook County Circuit Court", "Chicago City Council", "Cook County Assessor's Office", "Chicago Park District"],
-        "correctAnswer": ["Cook County Circuit Court"],
-        "source": "https://news.wttw.com/2026/12/18/cook-county-court-s-critical-e-filing-records-services-restored-after-cybersecurity"
+        "question": "Billionaire couple Barbara and Barre Seid have been causing issues in Lincoln Park by paying people to engage in what nuisance behavior?",
+        "answers": ["Acting as unofficial town criers", "Playing loud instruments at night", "Spreading nuts for squirrels to eat", "Emptying beverages in the grass"],
+        "correctAnswer": ["Spreading nuts for squirrels to eat"],
+        "source": "https://blockclubchicago.org/2026/10/13/a-billionaires-squirrel-feeding-operation-is-driving-lincoln-park-neighbors-nuts/"
 
     }
 ]
