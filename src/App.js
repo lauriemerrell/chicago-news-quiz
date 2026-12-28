@@ -102,7 +102,7 @@ function App() {
       const finalScore = Math.round(correctQuestionsCount / completedQuestionsCount * 100)
 
       const copyResults = () => {
-        const resultsText = 'I scored ' + finalScore + '% on the Chicago local news quiz 2025! Take the quiz at: https://lauriemerrell.com/chicago-news-quiz-2025/'
+        const resultsText = 'I scored ' + finalScore + '% on the Chicago local news quiz 2026! Take the quiz at: https://lauriemerrell.com/chicago-news-quiz-2025/'
         navigator.clipboard.writeText(resultsText)
       }
 
@@ -180,7 +180,7 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <p> Chicago Local News Quiz 2025 </p>
+        <p> Chicago Local News Quiz 2026 </p>
       </header>
 
       {showStart && <StartPage/>}
